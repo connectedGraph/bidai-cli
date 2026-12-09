@@ -1,10 +1,29 @@
-# Bidai-cli
+<div align="center">
+  <img src="assets/icon.png" width="96" alt="笔袋 App 图标">
+  <pre>
+ ____ ___ ____    _    ___    ____ _     ___ 
+| __ )_ _|  _ \  / \  |_ _|  / ___| |   |_ _|
+|  _ \| || | | |/ _ \  | |  | |   | |    | | 
+| |_) | || |_| / ___ \ | |  | |___| |___ | | 
+|____/___|____/_/   \_\___|  \____|_____|___|
+</pre>
+</div>
+
+<p align="center"><b>笔袋 App 非官方命令行工具 · Node.js SDK · 本地 HTTP Server</b></p>
+
+<p align="center">
+  <code>MIT License</code> · <code>Node.js ≥ 20</code> · <code>TypeScript</code> · <code>非官方项目</code>
+</p>
+
+---
 
 笔袋 App（[gaojiua.com](https://gaojiua.com)）的**非官方**命令行工具、Node.js SDK 与本地 HTTP Server。覆盖 App 内的网盘、学习资源（学科网试卷与教辅）、社区论坛与消息。
 
 基于 TypeScript + Node.js（ESM）构建，核心 `BidaiClient` 与 CLI / HTTP Server 完全解耦，方便脚本、Agent 或独立服务直接调用。
 
 > 本项目为非官方社区项目，与笔袋 App 及其运营方没有关联。请先阅读下方[免责声明](#免责声明)，并在遵守法律法规与平台用户协议的前提下使用。
+>
+> 页首图标版权归笔袋 App 所有，此处仅用于标识本项目所对接的服务。
 
 ---
 
