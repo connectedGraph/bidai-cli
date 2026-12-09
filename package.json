@@ -1,0 +1,41 @@
+{
+  "name": "bidai-cli",
+  "version": "0.2.0",
+  "description": "笔袋 App（gaojiua.com）非官方 CLI / SDK / HTTP Server，覆盖 App 内网盘、学习资源、社区论坛与消息",
+  "license": "MIT",
+  "author": "connectedGraph",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/connectedGraph/bidai-cli.git"
+  },
+  "homepage": "https://github.com/connectedGraph/bidai-cli",
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "bin": {
+    "bidai": "./dist/src/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/src/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc && chmod +x dist/src/cli.js",
+    "clean": "rm -rf dist",
+    "test": "pnpm run build && node --test dist/test/*.test.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "commander": "^13.1.0",
+    "cos-nodejs-sdk-v5": "^2.14.12"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "typescript": "^5.8.2"
+  }
+}
